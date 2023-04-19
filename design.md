@@ -4,8 +4,8 @@
 
 ### courses
 
-`| id | course_code | course_title |`
+`| id | subject | code | title |`
 
 ### history
 
-`| used_count |`
+`| id | name | value |`
