@@ -32,4 +32,12 @@
         - Refer [How to run frontend app on your local machine]()
         - 'Total student money saved' is read from our database every time we open a new frontend web page. Hence, we can assume read operation is successful if we can see 'Total student money saved'
 
+## TODO
+- VM setup
+- Network configuration
+- Access control
+
+These are pure pain.
+I should write wikis for this.
+
 Contact Junsu if there's any issues.
