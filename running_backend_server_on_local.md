@@ -1,0 +1,35 @@
+# Running the backend server on your local machine
+
+> When developing, it can be beneficial to operate the Unofficial Transcript Generator (UTG) server locally. 
+> Meanwhile, consider utilizing the existing PostgreSQL database housed on the Oracle Cloud Virtual Machine to avoid too much overhead.
+
+## Setting Up and Running the UTG Server Locally
+
+### Requirements
+- Python 3.11
+- PIP
+- Credentials
+    - Reach out to Junsu. Credential will be shared in `.env` file.
+- Proper Github repo privilege.
+
+### Installation
+1. Clone the [repo](https://github.com/anjjunsu/unofficial-transcript-generator.git)
+2. Setup virtual environment (optional, but highly recommended): While not strictly necessary, it is much convenient to create a virtual environment in terms of management. This can be done with tools such as [venv](https://docs.python.org/3/library/venv.html), or third-party tools like [anaconda](https://docs.anaconda.com/free/anaconda/install/index.html).
+    - Recommending to setup virtual environment on `{Your path to repo}/backend/utg` to prevent easier gitignore management.
+    - If you choose to use other path, make sure to update `.gitignore` accordingly.
+3. Replace shared `.env` file with `{Your path to repo}/backend/.env.example`
+4. Install required Python packages. Go to `{Your path to repo}/backend`, and run `pip install -r requirements.txt`
+
+### Running the server
+1. Run `run.py` file
+    - $ `python {Your path to repo}/backend/run.py`
+
+### Verification
+- Check if the `Uvicorn` is running on port 8000
+- Check connection with database
+    - You can send test api request using connection string
+    - Or open the frontend page and see if 'Total student money saved' is properly displayed.
+        - Refer [How to run frontend app on your local machine]()
+        - 'Total student money saved' is read from our database every time we open a new frontend web page. Hence, we can assume read operation is successful if we can see 'Total student money saved'
+
+Contact Junsu if there's any issues.
