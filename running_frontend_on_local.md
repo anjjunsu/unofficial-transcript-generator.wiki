@@ -1,9 +1,18 @@
 # Running frontend on your local machine
 
-You know how to run react app. Right? I believe in you, and I'll try to update this page when I have a time to do.
+Currently, we are using React for our frontend.
 
-Or feel free to update this page by yourself.
+## Requirements
 
-Thank you!
+- Node
+- Npm
 
-= Junsu =
+## Steps
+
+After cloning the repo, follow these steps:
+
+1. Delete `package-lock.json` file if present.
+
+2. Run `npm install`
+
+3. Run `npm start`
