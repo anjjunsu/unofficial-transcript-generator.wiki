@@ -42,4 +42,4 @@
 These are pure pain.
 I should write wikis for this.
 
-Contact @Junsu if there are any issues.
+Contact Junsu if there are any issues.
