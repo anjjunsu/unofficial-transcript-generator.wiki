@@ -25,7 +25,9 @@
     - $ `python {Your path to repo}/backend/run.py`
 
 ### Verification
-- Check if the `Uvicorn` is running on port 8000
+- ~Check if the `Uvicorn` is running on port 8000~
+    > Please note: While using web server implementation such as `Uvicorn` is a good practice, you can simply run Python script for dev purpose. Junsu will take care of operation part.
+- Check if the server running properly by checking your processes (e.g. `ps` in Unix based OS).
 - Check connection with database
     - You can send test api request using connection string
     - Or open the frontend page and see if 'Total student money saved' is properly displayed.
