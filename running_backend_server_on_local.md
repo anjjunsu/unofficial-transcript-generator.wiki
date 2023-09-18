@@ -23,6 +23,8 @@
 ### Running the server
 1. Run `run.py` file
     - $ `python {Your path to repo}/backend/run.py`
+    - If you encounter a 'ModuleNotFoundError: No module named 'uvicorn' error, it means that some packages may not have been successfully installed when you ran 'pip install -r requirements.txt. So Install postgresql by typing `brew install postgresql@14`
+
 
 ### Verification
 - ~Check if the `Uvicorn` is running on port 8000~
