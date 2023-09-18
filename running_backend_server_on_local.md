@@ -29,6 +29,12 @@
 ### Verification
 - ~Check if the `Uvicorn` is running on port 8000~
     > Please note: While using web server implementation such as `Uvicorn` is a good practice, you can simply run Python script for dev purposes. Junsu will take care of the operations part.
+    - `ps aux | grep uvicorn`: This command is used to check if a process with the name ‘uvicorn’ is currently running on your system. 
+         - `ps aux` lists all the currently running processes. 
+         - `grep uvicorn` filters the output to only show lines that include ‘uvicorn’. 
+    - `uvicorn src.main:app` : This command is used to start an ASGI application using Uvicorn. 
+         - `uvicorn` is the command to start the Uvicorn server. 
+         - `src.main:app` specifies the application to run. It should be in the format `<module>:<attribute>`. In this case, `src.main` is the module (Python file), and `app` is the attribute (FastAPI application instance).
 - Check if the server running properly by checking your processes (e.g. `ps` in Unix-based OS).
 - Check connection with the database
     - You can send test API requests using a connection string
